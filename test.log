@@ -1,0 +1,10 @@
+2025-01-10 10:15:23 INFO  [auth] User 'jaydeep' logged in from 192.168.1.15
+2025-01-10 10:16:01 WARN  [auth] Failed login attempt for user 'admin'
+2025-01-10 10:16:15 ERROR [db] Connection timeout while querying table 'users'
+2025-01-10 10:17:44 INFO  [server] Started background job ID=7281
+2025-01-10 10:18:09 DEBUG [cache] Cache miss for key 'user_profile_102'
+2025-01-10 10:18:15 ERROR [server] Unhandled exception: IndexError: list index out of range
+2025-01-10 10:19:33 INFO  [payment] Transaction ID=8832 STATUS=SUCCESS amount=499.00
+2025-01-10 10:20:45 WARN  [payment] Payment gateway latency: 1200ms
+2025-01-10 10:22:55 INFO  [auth] User 'guest' logged out
+2025-01-10 10:25:19 ERROR [auth] Too many failed login attempts, user 'admin' locked out
